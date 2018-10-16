@@ -25,7 +25,7 @@
 Возвращает размер типа переменной в байтах  
 `sizeof(_тип переменной, либо сама переменная_)`  
 `sizeof(int)`  
-### Метод `numeric_limitsint<_тип переменной_>`:  
+### Метод `numeric_limits<_тип переменной_>`:  
 Возвращает минимальное и максимальное значения заданного типа  
-`numeric_limitsint<int>::min()`  
-`numeric_limitsint<int>::max()`  
+`numeric_limits<int>::min()`  
+`numeric_limits<int>::max()`  
