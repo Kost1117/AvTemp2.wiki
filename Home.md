@@ -30,3 +30,6 @@
 `numeric_limits<int>::min()`  
 `numeric_limits<int>::max()`  
 ### Метод `static_cast<_тип переменной_>`  
+Принудительно рпиводит переменную к типу указанному в кавычках.  
+`static_cast<int>(unsigned)`  
+`static_cast<int>(t.size())`  
