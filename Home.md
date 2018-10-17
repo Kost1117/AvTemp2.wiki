@@ -32,3 +32,9 @@
 Принудительно рпиводит переменную к типу указанному в кавычках.  
 `static_cast<int>(unsigned)`  
 `static_cast<int>(t.size())`  
+## Перечислимый тип (enumeration)  
+`enum class RequestType {
+  ADD,
+  REMOVE,
+  NEGATE
+};`
