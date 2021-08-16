@@ -1,1 +1,1 @@
-Welcome to the AvTemp2 wiki!
+Welcome to the Yellow Belt!
